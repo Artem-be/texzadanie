@@ -1,0 +1,12 @@
+target/
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+.idea/
+.vscode/

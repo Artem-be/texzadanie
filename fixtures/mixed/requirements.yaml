@@ -1,0 +1,4 @@
+requirements:
+  - id: FR-DEMO-001
+    title: Mixed language example
+    description: The scanner MUST read all six annotated files.
