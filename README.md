@@ -7,6 +7,8 @@ SDD Navigator сканирует один проект и связывает т�
 В каталоге клона нужны Rust и Cargo (проверено на 1.90.0), компиляторы C и C++ и системный линковщик для нативных грамматик Tree-sitter. На Ubuntu эти инструменты предоставляет пакет `build-essential`. Для первой сборки потребуется доступ к crates.io. Все версии зависимостей зафиксированы в `Cargo.lock`. [Установка Rust](https://www.rust-lang.org/tools/install)
 
 ```sh
+git clone https://github.com/Artem-be/texzadanie.git
+cd texzadanie
 cargo build --release --locked
 ```
 
